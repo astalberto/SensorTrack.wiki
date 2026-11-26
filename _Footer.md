@@ -1,0 +1,1 @@
+Wiki verificada contra el commit [`5cdf93c`](https://github.com/astalberto/SensorTrack/commit/5cdf93c1848133a28b3859e8594a24e9d14ebff2) de `main` el 25/11/2026. Si cambia el código, el esquema o las evidencias, revisa la tabla de mantenimiento en [Inicio](Home).
