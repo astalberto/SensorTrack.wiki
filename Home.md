@@ -8,13 +8,13 @@ Esta wiki documenta el estado real del repositorio [astalberto/SensorTrack](http
 
 | # | Entregable | Estado | Página de la wiki | Ubicación en el repositorio |
 |---|---|---|---|---|
-| 1 | Código fuente completo del proyecto Flutter en GitHub, bien documentado | ✅ Completo | [02 Arquitectura](02-Arquitectura-del-sistema) · [03 Tecnologías](03-Tecnologías-y-herramientas) · [04 Instalación](04-Instalación-y-configuración) · [05 Funcionamiento](05-Funcionamiento-de-la-aplicación) | [`lib/`][lib] · [`test/`][test] · [`README.md`][readme] · [`docs/`][docs] |
-| 2 | Evidencias de la aplicación ejecutándose en un dispositivo físico | 🟡 Parcial | [07 Evidencias y pruebas](07-Evidencias-y-pruebas), sección A | [`docs/evidencias/`][evidencias] · [`docs/images/`][images] |
-| 3 | Evidencia de la captura de los sensores | 🟡 Parcial | [07 Evidencias y pruebas](07-Evidencias-y-pruebas), sección B | [`docs/evidencias/`][evidencias] · [`docs/images/`][images] |
-| 4 | Evidencia de los registros almacenados en Supabase | 🟡 Parcial | [07 Evidencias y pruebas](07-Evidencias-y-pruebas), sección C | [`docs/images/Captura Base de Datos.png`][captura-bd] |
-| 5 | Script SQL de creación de la tabla | ✅ Completo | [06 Base de datos – Supabase](06-Base-de-datos-Supabase) | [`supabase/migrations/20261125120000_crear_sensor_readings.sql`][migracion] |
-| 6 | Informe técnico breve sobre la arquitectura y el funcionamiento | ✅ Redactado | [09 Informe técnico](09-Informe-técnico) | [`docs/informe_tecnico.md`][informe] (versión extensa) |
-| 7 | Demostración práctica de la aplicación al docente | ⏳ Guía lista, demostración pendiente | [10 Demostración del proyecto](10-Demostración-del-proyecto) | — |
+| 1 | Código fuente completo del proyecto Flutter en GitHub, bien documentado | ✅ Completo | [02 Arquitectura](https://github.com/astalberto/SensorTrack/wiki/02-Arquitectura-del-sistema) · [03 Tecnologías](https://github.com/astalberto/SensorTrack/wiki/03-Tecnologías-y-herramientas) · [04 Instalación](https://github.com/astalberto/SensorTrack/wiki/04-Instalación-y-configuración) · [05 Funcionamiento](https://github.com/astalberto/SensorTrack/wiki/05-Funcionamiento-de-la-aplicación) | [`lib/`][lib] · [`test/`][test] · [`README.md`][readme] · [`docs/`][docs] |
+| 2 | Evidencias de la aplicación ejecutándose en un dispositivo físico | 🟡 Parcial | [07 Evidencias y pruebas](https://github.com/astalberto/SensorTrack/wiki/07-Evidencias-y-pruebas), sección A | [`docs/evidencias/`][evidencias] · [`docs/images/`][images] |
+| 3 | Evidencia de la captura de los sensores | 🟡 Parcial | [07 Evidencias y pruebas](https://github.com/astalberto/SensorTrack/wiki/07-Evidencias-y-pruebas), sección B | [`docs/evidencias/`][evidencias] · [`docs/images/`][images] |
+| 4 | Evidencia de los registros almacenados en Supabase | 🟡 Parcial | [07 Evidencias y pruebas](https://github.com/astalberto/SensorTrack/wiki/07-Evidencias-y-pruebas), sección C | [`docs/images/Captura Base de Datos.png`][captura-bd] |
+| 5 | Script SQL de creación de la tabla | ✅ Completo | [06 Base de datos – Supabase](https://github.com/astalberto/SensorTrack/wiki/06-Base-de-datos-Supabase) | [`supabase/migrations/20261125120000_crear_sensor_readings.sql`][migracion] |
+| 6 | Informe técnico breve sobre la arquitectura y el funcionamiento | ✅ Redactado | [09 Informe técnico](https://github.com/astalberto/SensorTrack/wiki/09-Informe-técnico) | [`docs/informe_tecnico.md`][informe] (versión extensa) |
+| 7 | Demostración práctica de la aplicación al docente | ⏳ Guía lista, demostración pendiente | [10 Demostración del proyecto](https://github.com/astalberto/SensorTrack/wiki/10-Demostración-del-proyecto) | — |
 
 ✅ completo · 🟡 hay evidencia, falta completar · ⏳ pendiente
 
@@ -26,7 +26,7 @@ Esta wiki documenta el estado real del repositorio [astalberto/SensorTrack](http
 | 2 | Captura de Home con «Conectado a Supabase», del detalle de un registro y de los estados de error (sin internet, permiso de ubicación denegado). Confirmar el modelo del teléfono de Josué. | Los tres |
 | 3 | Video corto moviendo y girando el teléfono, planificado en el [documento de arquitectura][arquitectura] (sección 9). | Alberto |
 | 4 | Registros de `alberto` y `cody`: los 8 registros actuales son de `josue`. Captura de las políticas RLS o del resultado de las consultas de verificación. | Josué |
-| 5 | Confirmar con el docente las diferencias con el script base del taller: `id` entero en lugar de UUID y el campo `capturado_por`. Ver [06 Base de datos](06-Base-de-datos-Supabase). | Josué |
+| 5 | Confirmar con el docente las diferencias con el script base del taller: `id` entero en lugar de UUID y el campo `capturado_por`. Ver [06 Base de datos](https://github.com/astalberto/SensorTrack/wiki/06-Base-de-datos-Supabase). | Josué |
 | 6 | Anotar los resultados de las pruebas en dispositivo físico. Exportarlo a PDF si el docente lo pide como archivo. | Alberto |
 | 7 | Acordar el orden y los responsables de la demostración y ensayarla. | Los tres |
 
@@ -45,7 +45,7 @@ Esta wiki documenta el estado real del repositorio [astalberto/SensorTrack](http
 
 ## Tecnologías principales
 
-Flutter 3.47.9 · Dart 3.13.7 · `supabase_flutter` 2.18.3 · `sensors_plus` 7.1.1 · `geolocator` 14.1.2 · `fl_chart` 1.3.1 · Supabase (PostgreSQL y API REST). Detalle en [03 Tecnologías y herramientas](03-Tecnologías-y-herramientas).
+Flutter 3.47.9 · Dart 3.13.7 · `supabase_flutter` 2.18.3 · `sensors_plus` 7.1.1 · `geolocator` 14.1.2 · `fl_chart` 1.3.1 · Supabase (PostgreSQL y API REST). Detalle en [03 Tecnologías y herramientas](https://github.com/astalberto/SensorTrack/wiki/03-Tecnologías-y-herramientas).
 
 ## Estado del proyecto
 
@@ -69,16 +69,16 @@ Situación al 25/11/2026, sobre el commit [`5cdf93c`][commit] de `main`:
 
 | Página | Contenido |
 |---|---|
-| [01 Introducción y objetivos](01-Introducción-y-objetivos) | Contexto, problema, objetivos y alcance |
-| [02 Arquitectura del sistema](02-Arquitectura-del-sistema) | Arquitectura por features, componentes, dependencias y diagramas |
-| [03 Tecnologías y herramientas](03-Tecnologías-y-herramientas) | Versiones, propósito y documentación oficial |
-| [04 Instalación y configuración](04-Instalación-y-configuración) | Ejecutar el proyecto desde cero, credenciales, permisos y problemas frecuentes |
-| [05 Funcionamiento de la aplicación](05-Funcionamiento-de-la-aplicación) | Captura, procesamiento, visualización y almacenamiento, funcionalidad por funcionalidad |
-| [06 Base de datos – Supabase](06-Base-de-datos-Supabase) | Script SQL, estructura, restricciones, RLS y flujo de datos |
-| [07 Evidencias y pruebas](07-Evidencias-y-pruebas) | Dispositivo físico, sensores, registros en Supabase y pruebas automáticas |
-| [08 Manual de usuario](08-Manual-de-usuario) | Guía paso a paso para usar la app |
-| [09 Informe técnico](09-Informe-técnico) | Síntesis de arquitectura y funcionamiento |
-| [10 Demostración del proyecto](10-Demostración-del-proyecto) | Guion de la demostración al docente |
+| [01 Introducción y objetivos](https://github.com/astalberto/SensorTrack/wiki/01-Introducción-y-objetivos) | Contexto, problema, objetivos y alcance |
+| [02 Arquitectura del sistema](https://github.com/astalberto/SensorTrack/wiki/02-Arquitectura-del-sistema) | Arquitectura por features, componentes, dependencias y diagramas |
+| [03 Tecnologías y herramientas](https://github.com/astalberto/SensorTrack/wiki/03-Tecnologías-y-herramientas) | Versiones, propósito y documentación oficial |
+| [04 Instalación y configuración](https://github.com/astalberto/SensorTrack/wiki/04-Instalación-y-configuración) | Ejecutar el proyecto desde cero, credenciales, permisos y problemas frecuentes |
+| [05 Funcionamiento de la aplicación](https://github.com/astalberto/SensorTrack/wiki/05-Funcionamiento-de-la-aplicación) | Captura, procesamiento, visualización y almacenamiento, funcionalidad por funcionalidad |
+| [06 Base de datos – Supabase](https://github.com/astalberto/SensorTrack/wiki/06-Base-de-datos-Supabase) | Script SQL, estructura, restricciones, RLS y flujo de datos |
+| [07 Evidencias y pruebas](https://github.com/astalberto/SensorTrack/wiki/07-Evidencias-y-pruebas) | Dispositivo físico, sensores, registros en Supabase y pruebas automáticas |
+| [08 Manual de usuario](https://github.com/astalberto/SensorTrack/wiki/08-Manual-de-usuario) | Guía paso a paso para usar la app |
+| [09 Informe técnico](https://github.com/astalberto/SensorTrack/wiki/09-Informe-técnico) | Síntesis de arquitectura y funcionamiento |
+| [10 Demostración del proyecto](https://github.com/astalberto/SensorTrack/wiki/10-Demostración-del-proyecto) | Guion de la demostración al docente |
 
 ## Mantenimiento de esta wiki
 
